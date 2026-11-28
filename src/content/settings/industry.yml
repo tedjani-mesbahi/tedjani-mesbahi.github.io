@@ -1,0 +1,90 @@
+# Rubrique « Collaborations industrielles » de la page d'accueil (modifiable dans Pages → Collaborations industrielles).
+intro_fr: 'Thèses CIFRE, chaire industrielle, projets européens et transfert de technologie : mes travaux sur les batteries se construisent avec les acteurs de l’énergie, de la mobilité et de la construction.'
+intro_en: 'Industrial PhDs, an industrial chair, European projects and technology transfer: my battery research is built with companies in energy, mobility and construction.'
+partners:
+  - name: EDF R&D
+    full_name: Électricité de France
+    sector_fr: Énergie
+    sector_en: Energy
+    context_fr: Thèse CIFRE co-encadrée avec ICube sur la modélisation du vieillissement des batteries par l’IA ; partenaire du projet européen ENERGETIC.
+    context_en: Industrial (CIFRE) PhD co-supervised with ICube on AI-based battery ageing models; partner in the European ENERGETIC project.
+    period: 2023 –
+    link: https://www.edf.fr/
+    hidden: false
+  - name: Eiffage
+    full_name: ''
+    sector_fr: Construction et énergie
+    sector_en: Construction and energy
+    context_fr: Chaire industrielle.
+    context_en: Industrial chair.
+    period: ''
+    link: https://www.eiffage.com/
+    hidden: false
+  - name: SATT Conectus
+    full_name: Société d’accélération du transfert de technologies, Alsace
+    sector_fr: Transfert de technologie
+    sector_en: Technology transfer
+    context_fr: Programmes de maturation, dont SBOVA, pour optimiser par l’IA les batteries des véhicules électriques.
+    context_en: Maturation programmes, including SBOVA, using AI to optimise electric-vehicle batteries.
+    period: ''
+    link: https://www.conectus.fr/
+    hidden: false
+  - name: Capgemini Engineering
+    full_name: Altran Prototypes Automobiles
+    sector_fr: Ingénierie et R&D
+    sector_en: Engineering and R&D
+    context_fr: Partenaire industriel du projet ENERGETIC, consacré au BMS de nouvelle génération fondé sur un jumeau numérique.
+    context_en: Industrial partner in ENERGETIC, on next-generation battery management systems built on a digital twin.
+    period: 2023 – 2026
+    link: https://www.capgemini.com/
+    hidden: false
+  - name: Forsee Power
+    full_name: ''
+    sector_fr: Systèmes de batteries pour la mobilité
+    sector_en: Battery systems for mobility
+    context_fr: Partenaire industriel du projet ENERGETIC.
+    context_en: Industrial partner in ENERGETIC.
+    period: 2023 – 2026
+    link: https://www.forseepower.com/
+    hidden: false
+  - name: Typhoon HIL
+    full_name: ''
+    sector_fr: Simulation temps réel, hardware-in-the-loop
+    sector_en: Real-time simulation, hardware-in-the-loop
+    context_fr: Partenaire industriel du projet ENERGETIC.
+    context_en: Industrial partner in ENERGETIC.
+    period: 2023 – 2026
+    link: https://www.typhoon-hil.com/
+    hidden: false
+  - name: Assystem
+    full_name: ''
+    sector_fr: Ingénierie
+    sector_en: Engineering
+    context_fr: Publications communes sur le stockage hybride batterie / supercondensateur et le vieillissement des cellules en véhicule électrique.
+    context_en: Joint papers on battery / supercapacitor hybrid storage and cell ageing in electric vehicles.
+    period: 2017 – 2018
+    link: https://www.assystem.com/
+    hidden: true
+formats:
+  - icon: users
+    title_fr: Thèses CIFRE et co-encadrées
+    title_en: Industrial and joint PhDs
+    text_fr: Un doctorant travaille sur votre question, entre votre entreprise et le laboratoire ICube.
+    text_en: A PhD student works on your question, between your company and the ICube Laboratory.
+  - icon: rocket
+    title_fr: Projets collaboratifs
+    title_en: Collaborative projects
+    text_fr: Montage et coordination de projets européens et régionaux (Horizon Europe, Interreg).
+    text_en: Building and coordinating European and regional projects (Horizon Europe, Interreg).
+  - icon: flask
+    title_fr: Expertise et essais
+    title_en: Expertise and testing
+    text_fr: Modélisation, diagnostic, vieillissement et sécurité des batteries, avec la plateforme de vieillissement de l’INSA Strasbourg.
+    text_en: Battery modelling, diagnosis, ageing and safety, with the INSA Strasbourg battery ageing platform.
+  - icon: cap
+    title_fr: Stages et projets d’élèves
+    title_en: Internships and student projects
+    text_fr: Projets d’élèves ingénieurs et stages de fin d’études sur vos sujets.
+    text_en: Engineering student projects and final-year internships on your topics.
+contact_fr: Un projet, une thèse CIFRE ou une question sur les batteries ? Écrivez-moi.
+contact_en: A project, an industrial PhD or a battery question? Write to me.

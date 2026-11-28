@@ -9,6 +9,7 @@ import AboutSection from './home/AboutSection.astro';
 import TeachingSection from './home/TeachingSection.astro';
 import GallerySection from './home/GallerySection.astro';
 import PositionsSection from './home/PositionsSection.astro';
+import IndustrySection from './home/IndustrySection.astro';
 import { getSections, getNews } from '../lib/content';
 import type { Lang } from '../lib/i18n';
 
@@ -25,6 +26,7 @@ const usedImages = slides.map((n) => n.image).filter(Boolean);
 const titleOf = (sec: any) => (lang === 'fr' ? sec.title_fr : sec.title_en) || sec.title_fr || sec.id;
 const components: Record<string, any> = {
   research: ResearchSection,
+  industry: IndustrySection,
   publications: PublicationsSection,
   blog: BlogSection,
   team: TeamSection,

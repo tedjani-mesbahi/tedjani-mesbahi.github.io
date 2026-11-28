@@ -7,6 +7,10 @@ sections:
     visible: true
     title_fr: Recherche & projets
     title_en: Research & projects
+  - id: industry
+    visible: true
+    title_fr: Collaborations industrielles
+    title_en: Industry partnerships
   - id: publications
     visible: true
     title_fr: Publications

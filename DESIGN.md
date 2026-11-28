@@ -44,6 +44,9 @@ Restrained: neutrals plus one blue accent. Light theme by default (readers at de
 - **Project card**: 1 px border, 12 px radius, acronym in serif accent color, programme/role/period tags, summary, link; hover raises a soft offset shadow.
 - **Timeline**: vertical 2 px line with accent dots, period in tabular figures.
 - **Icon links**: monochrome inline SVG glyphs (email, Google Scholar, ORCID, LinkedIn, ResearchGate, HAL), 40 px hit area.
+- **Partner card** (industry section): company name in serif, period in tabular figures on the right, entity line muted, sector tag, one-sentence collaboration, domain link with an external-link glyph. Typographic only: no company logos.
+- **Collaboration formats**: icon tile + title + one line, four columns on wide screens; a bordered contact strip with one primary button closes the section.
+- **Teaching**: the professor's intro (serif, ~66ch) beside a bordered "Programmes and roles" panel; topic chips under the intro; courses as bordered cards (level and school tags); student projects in the facility-style callout.
 - Buttons and inputs: 8 px radius, 1 px border, accent fill for primary.
 
 ## Photo sliders (added on request)

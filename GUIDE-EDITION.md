@@ -106,6 +106,18 @@ Menu **Réglages** → **Profil et coordonnées** :
 
 ---
 
+## 6 bis. Collaborations industrielles
+
+Menu **Pages** → **Collaborations industrielles** :
+
+- **Partenaires industriels** : une carte par entreprise (nom, secteur, nature de la collaboration en une ou deux phrases, période, site web). Faites glisser pour changer l'ordre ; cochez **Masquer du site** pour retirer un partenaire sans le supprimer. Pour une collaboration en cours, écrivez la période ainsi : « 2023 – ».
+- **Formats de collaboration** : les blocs « Travailler ensemble » (icône, titre, une phrase).
+- **Phrase d'appel au contact** : affichée avec un bouton « Prendre contact » qui ouvre un e-mail vers votre adresse.
+
+Pas de logos d'entreprises : les noms suffisent et évitent les questions de droits.
+
+---
+
 ## 7. Réorganiser ou masquer les rubriques
 
 Menu **Réglages** → **Rubriques de la page d'accueil** :
@@ -114,7 +126,7 @@ Menu **Réglages** → **Rubriques de la page d'accueil** :
 - décochez **Afficher** pour la masquer ;
 - modifiez les titres en français et en anglais.
 
-La rubrique **Enseignement** est masquée au départ : complétez d'abord **Pages → Enseignement** (liste des cours), puis cochez **Afficher**.
+Pour masquer une rubrique (par exemple **Enseignement** ou **Collaborations industrielles**), décochez **Afficher**.
 
 ---
 
@@ -125,7 +137,8 @@ Menu **Pages** :
 - **Biographie et parcours** : biographie, thèmes, diplômes, étapes du parcours, distinctions.
 - **Recherche** : thèmes de recherche et équipements.
 - **Équipe et thèses** : doctorants, post-doctorants, thèses soutenues (statut « En cours » ou « Ancien »).
-- **Enseignement** : cours et projets d'élèves.
+- **Enseignement** : introduction, **thèmes enseignés** (mots-clés), **programmes et responsabilités** (encadré à droite : nom, votre rôle, établissement, lien), **cours** (affichés en cartes avec niveau et établissement) et projets d'élèves.
+- **Collaborations industrielles** : voir la partie 6 bis.
 
 ---
 

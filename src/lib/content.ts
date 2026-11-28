@@ -46,8 +46,9 @@ export const getAbout = () => setting('about');
 export const getResearch = () => setting('research');
 export const getTeam = () => setting('team');
 export const getTeaching = () => setting('teaching');
+export const getIndustry = () => setting('industry');
 
-export const SECTION_IDS = ['news', 'research', 'publications', 'team', 'positions', 'gallery', 'blog', 'about', 'teaching'] as const;
+export const SECTION_IDS = ['news', 'research', 'industry', 'publications', 'team', 'positions', 'gallery', 'blog', 'about', 'teaching'] as const;
 
 export function getSections() {
   const data = setting('sections');

@@ -1,5 +1,40 @@
 intro_fr: 'Depuis 2008, j’enseigne ce que je recherche : stocker, gérer et utiliser intelligemment l’énergie électrique. Des batteries et supercondensateurs aux systèmes hybrides et à la mobilité électrique, mes cours font entrer en classe les questions du laboratoire et les besoins de l’industrie. J’interviens à l’INSA Strasbourg, à l’ENIM Metz et à l’École Centrale de Nantes, où j’ai contribué au Master européen Erasmus Mundus E-PiCo, et j’ai créé le parcours d’ingénieur « Smart Manufacturing » enseigné en anglais pour préparer les étudiants à l’Industrie X.0. Hors de l’amphithéâtre, je coordonne la mobilité internationale et les doubles diplômes, afin que mes étudiants apprennent à travailler au-delà des frontières comme des disciplines.'
 intro_en: 'Since 2008, I have taught what I research: how to store, manage and use electrical energy intelligently. From batteries and supercapacitors to hybrid energy systems and electric mobility, my courses bring the questions of the laboratory and the needs of industry straight into the classroom. I teach at INSA Strasbourg, ENIM Metz and École Centrale de Nantes, where I contributed to the Erasmus Mundus Joint Master E-PiCo, and I have created the English-taught “Smart Manufacturing” engineering track to prepare students for Industry X.0. Beyond the lecture hall, I coordinate international student mobility and double-degree exchanges, so that my students learn to work across borders as well as across disciplines.'
+topics_fr:
+  - Batteries et supercondensateurs
+  - Systèmes énergétiques hybrides
+  - Gestion de l’énergie
+  - Mobilité électrique
+  - Industrie X.0
+topics_en:
+  - Batteries and supercapacitors
+  - Hybrid energy systems
+  - Energy management
+  - Electric mobility
+  - Industry X.0
+programmes:
+  - name_fr: Smart Manufacturing
+    role_fr: Création du parcours
+    role_en: Founder
+    place: ''
+    text_fr: Parcours d’ingénieur enseigné en anglais, pour préparer les étudiants à l’Industrie X.0.
+    text_en: English-taught engineering track preparing students for Industry X.0.
+    link: ''
+  - name_fr: E-PiCo
+    role_fr: Contribution
+    role_en: Contributor
+    place: École Centrale de Nantes
+    text_fr: Master conjoint Erasmus Mundus « Electric Vehicle Propulsion and Control ».
+    text_en: Erasmus Mundus Joint Master in Electric Vehicle Propulsion and Control.
+    link: https://master-epico.ec-nantes.fr/
+  - name_fr: Mobilité internationale
+    name_en: International mobility
+    role_fr: Coordination
+    role_en: Coordinator
+    place: ''
+    text_fr: Échanges internationaux et doubles diplômes des élèves ingénieurs.
+    text_en: International exchanges and double degrees for engineering students.
+    link: ''
 courses: []
 student_projects_fr: Les élèves ingénieurs ont participé aux bancs d'essai et démonstrateurs du projet VEHICLE.
 student_projects_en: Engineering students took part in the test benches and demonstrators of the VEHICLE project.

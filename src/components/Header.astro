@@ -13,9 +13,10 @@ interface Props {
 const { lang, path, sections, other, name } = Astro.props;
 const s = t(lang);
 const pages: Record<string, string> = { news: 'news/', publications: 'publications/', blog: 'blog/' };
-const navIds = ['research', 'publications', 'team', 'positions', 'news', 'blog', 'teaching', 'about'];
+const navIds = ['research', 'industry', 'publications', 'team', 'positions', 'news', 'blog', 'teaching', 'about'];
 const shortLabels: Record<string, Record<Lang, string>> = {
   research: { fr: 'Recherche', en: 'Research' },
+  industry: { fr: 'Industrie', en: 'Industry' },
   team: { fr: 'Équipe', en: 'Team' },
   positions: { fr: 'Recrutement', en: 'Join us' },
 };

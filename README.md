@@ -16,7 +16,8 @@ public/admin/        Sveltia CMS (index.html + config.yml, French labels)
 public/uploads/      Images and files uploaded from the CMS (news/ holds INSA event photos, credited)
 src/content/
   settings/          site.yml (profile), sections.yml (home order/visibility),
-                     about.yml, research.yml, team.yml, teaching.yml
+                     about.yml, research.yml, team.yml, teaching.yml,
+                     industry.yml (industry partners, collaboration formats)
   news/              one YAML file per news item (FR + EN fields, optional photo)
   gallery/           one YAML file per gallery photo (filmstrip on the home page)
   updates/           one-line "In brief" items (attending, accepted, published...)

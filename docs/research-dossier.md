@@ -93,10 +93,20 @@ All 26 items are in `src/content/news/` with sources.
 
 1. Exact start year at INSA Strasbourg (between 2018 and 2019) and date of promotion to Professeur des universités (2025?).
 2. Exact title/role during 2016–2018 at L2EP Lille (postdoc, ATER?).
-3. Course list for the teaching section (hidden until filled).
+3. Course list for the teaching section (the section now shows the intro, topics, programmes and student projects; courses appear as cards once added).
 4. Portrait photo and optional CV (PDF) to upload in the CMS.
 5. Whether to show a phone number.
 6. SIS 67 partnership start year (the site says "ongoing").
+7. Industry section: Eiffage chair (name, start year, topic), SATT Conectus programmes (SBOVA, OptHySource?) and EDF R&D CIFRE start year. Assystem (joint papers 2017–2018) is in the file but hidden.
+8. Industry "Working together" formats, especially testing on the INSA battery ageing platform: confirm it is open to companies.
+9. Teaching: which school hosts the "Smart Manufacturing" track (INSA Strasbourg or ENIM Metz) and its web page, if any.
+
+## Industry partners (sources)
+
+- ENERGETIC consortium (Capgemini Engineering / Altran Prototypes Automobiles, EDF, Forsee Power, Typhoon HIL, Zabala Innovation): https://energeticproject.eu/consortium/ and CORDIS https://cordis.europa.eu/project/id/101103667
+- EDF R&D CIFRE thesis on battery ageing modelling with AI (EDF R&D × ICube): https://seeds.cnrs.fr/wp-content/uploads/2024/07/Offre_These_EDF_INSA_Modelisation_Vieillissement_Batteries_IA.pdf
+- EDF co-authors (Emeric Brun, Isabelle Renault) and Assystem co-author (Redha Sadoun, 2017–2018): OpenAlex A5090221692
+- SATT Conectus, Eiffage industrial chair, OptHySource: the professor's own biography (about.yml), SBOVA teaser linked from team.yml
 
 ## Sources
 

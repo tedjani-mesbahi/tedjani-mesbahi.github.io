@@ -1,5 +1,6 @@
 ---
 import Section from '../Section.astro';
+import Icon from '../Icon.astro';
 import { t, pick, type Lang } from '../../lib/i18n';
 import { getTeaching } from '../../lib/content';
 
@@ -7,22 +8,71 @@ interface Props { lang: Lang; title: string; alt?: boolean }
 const { lang, title, alt } = Astro.props;
 const s = t(lang);
 const teaching = getTeaching();
-const courses: any[] = teaching.courses || [];
+const asList = (value: unknown) => (Array.isArray(value) ? value.map((v) => String(v ?? '').trim()).filter(Boolean) : []);
+const topics = asList(pick(teaching, 'topics', lang));
+const programmes: any[] = (teaching.programmes || []).filter((p: any) => p && (pick(p, 'name', lang) || p.name));
+const courses: any[] = (teaching.courses || []).filter((c: any) => c && pick(c, 'title', lang));
+const intro = pick(teaching, 'intro', lang);
+const studentProjects = pick(teaching, 'student_projects', lang);
 ---
 <Section id="teaching" title={title} alt={alt}>
-  {pick(teaching, 'intro', lang) && <p class="research-intro">{pick(teaching, 'intro', lang)}</p>}
+  <div class:list={['teach-grid', programmes.length === 0 && 'teach-grid--single']}>
+    <div class="teach-main">
+      {intro && <p class="teach-intro">{intro}</p>}
+      {topics.length > 0 && (
+        <div class="teach-topics">
+          <h3 class="mini-title">{s.teaching_topics}</h3>
+          <ul class="tag-list">
+            {topics.map((topic) => <li class="tag tag--plain">{topic}</li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+
+    {programmes.length > 0 && (
+      <aside class="teach-side" aria-labelledby="teaching-programmes">
+        <h3 id="teaching-programmes">{s.teaching_programmes}</h3>
+        <ul class="programmes">
+          {programmes.map((p) => {
+            const name = pick(p, 'name', lang) || p.name;
+            return (
+              <li class="programme">
+                <div class="programme__head">
+                  <h4>{p.link ? <a href={p.link} rel="noopener">{name}</a> : name}</h4>
+                  {pick(p, 'role', lang) && <span class="tag">{pick(p, 'role', lang)}</span>}
+                </div>
+                {pick(p, 'text', lang) && <p>{pick(p, 'text', lang)}</p>}
+                {p.place && <p class="programme__place"><Icon name="building" />{p.place}</p>}
+              </li>
+            );
+          })}
+        </ul>
+      </aside>
+    )}
+  </div>
+
   {courses.length > 0 && (
-    <ul class="news-list">
-      {courses.map((c) => (
-        <li class="news-item">
-          <span class="muted">{c.level}</span>
-          <div>
-            <h3>{pick(c, 'title', lang)}</h3>
+    <div class="subsection">
+      <h3 class="subsection__title">{s.teaching_courses}</h3>
+      <ul class="courses">
+        {courses.map((c) => (
+          <li class="course">
+            <div class="course__meta">
+              {c.level && <span class="tag">{c.level}</span>}
+              {c.institution && <span class="tag tag--plain">{c.institution}</span>}
+            </div>
+            <h4>{pick(c, 'title', lang)}</h4>
             {pick(c, 'description', lang) && <p>{pick(c, 'description', lang)}</p>}
-          </div>
-        </li>
-      ))}
-    </ul>
+          </li>
+        ))}
+      </ul>
+    </div>
   )}
-  {pick(teaching, 'student_projects', lang) && <p style="margin-top:1.5rem">{pick(teaching, 'student_projects', lang)}</p>}
+
+  {studentProjects && (
+    <div class="facility teach-projects">
+      <Icon name="cap" />
+      <p><strong>{s.student_projects}</strong>{studentProjects}</p>
+    </div>
+  )}
 </Section>

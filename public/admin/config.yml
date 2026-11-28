@@ -836,6 +836,123 @@ collections:
                 label: Lien (theses.fr…)
                 widget: string
                 required: false
+      - name: industry
+        label: Collaborations industrielles
+        file: src/content/settings/industry.yml
+        fields:
+          - name: intro_fr
+            label: Introduction (français)
+            widget: text
+            required: false
+          - name: intro_en
+            label: Introduction (anglais)
+            widget: text
+            required: false
+          - name: partners
+            label: Partenaires industriels
+            label_singular: partenaire
+            widget: list
+            required: false
+            hint: Faites glisser pour changer l'ordre. Cochez « Masquer du site » pour retirer un partenaire sans le supprimer.
+            summary: "{{name}}"
+            fields:
+              - name: name
+                label: Nom de l'entreprise
+                widget: string
+              - name: full_name
+                label: Nom complet ou entité
+                widget: string
+                required: false
+                hint: "Ex. : Électricité de France"
+              - name: sector_fr
+                label: Secteur (français)
+                widget: string
+                required: false
+              - name: sector_en
+                label: Secteur (anglais)
+                widget: string
+                required: false
+              - name: context_fr
+                label: Nature de la collaboration (français)
+                widget: text
+                required: false
+                hint: Une ou deux phrases (projet, thèse CIFRE, chaire, contrat…).
+              - name: context_en
+                label: Nature de la collaboration (anglais)
+                widget: text
+                required: false
+              - name: period
+                label: Période
+                widget: string
+                required: false
+                hint: "Ex. : 2023 – 2026, ou 2023 – pour une collaboration en cours"
+              - name: link
+                label: Site web
+                widget: string
+                required: false
+              - name: hidden
+                label: Masquer du site
+                widget: boolean
+                default: false
+                required: false
+          - name: formats
+            label: Formats de collaboration (« Travailler ensemble »)
+            label_singular: format
+            widget: list
+            required: false
+            summary: "{{title_fr}}"
+            fields:
+              - name: icon
+                label: Icône
+                widget: select
+                default: bulb
+                options:
+                  - label: Personnes (thèses, équipe)
+                    value: users
+                  - label: Fusée (projets)
+                    value: rocket
+                  - label: Laboratoire (essais)
+                    value: flask
+                  - label: Diplômé (étudiants)
+                    value: cap
+                  - label: Bâtiment (entreprise)
+                    value: building
+                  - label: Idée
+                    value: bulb
+                  - label: Batterie (modélisation)
+                    value: model
+                  - label: Stockage hybride
+                    value: hybrid
+                  - label: Intelligence artificielle
+                    value: ai
+                  - label: Flamme (sécurité)
+                    value: flame
+                  - label: Prix
+                    value: award
+              - name: title_fr
+                label: Titre (français)
+                widget: string
+              - name: title_en
+                label: Titre (anglais)
+                widget: string
+                required: false
+              - name: text_fr
+                label: Description (français)
+                widget: text
+                required: false
+              - name: text_en
+                label: Description (anglais)
+                widget: text
+                required: false
+          - name: contact_fr
+            label: Phrase d'appel au contact (français)
+            widget: string
+            required: false
+            hint: Affichée avec un bouton « Prendre contact » vers votre e-mail.
+          - name: contact_en
+            label: Phrase d'appel au contact (anglais)
+            widget: string
+            required: false
       - name: teaching
         label: Enseignement
         file: src/content/settings/teaching.yml
@@ -848,11 +965,61 @@ collections:
             label: Introduction (anglais)
             widget: text
             required: false
+          - name: topics_fr
+            label: Thèmes enseignés (français)
+            widget: list
+            required: false
+            hint: Mots-clés courts, affichés sous l'introduction.
+          - name: topics_en
+            label: Thèmes enseignés (anglais)
+            widget: list
+            required: false
+          - name: programmes
+            label: Programmes et responsabilités
+            label_singular: programme
+            widget: list
+            required: false
+            hint: Encadré à droite de l'introduction (formations créées, masters, coordination…).
+            summary: "{{name_fr}}"
+            fields:
+              - name: name_fr
+                label: Nom (français)
+                widget: string
+              - name: name_en
+                label: Nom (anglais)
+                widget: string
+                required: false
+              - name: role_fr
+                label: Votre rôle (français)
+                widget: string
+                required: false
+                hint: "Ex. : Création du parcours, Responsable, Intervenant"
+              - name: role_en
+                label: Votre rôle (anglais)
+                widget: string
+                required: false
+              - name: place
+                label: Établissement
+                widget: string
+                required: false
+              - name: text_fr
+                label: Description (français)
+                widget: text
+                required: false
+              - name: text_en
+                label: Description (anglais)
+                widget: text
+                required: false
+              - name: link
+                label: Lien
+                widget: string
+                required: false
           - name: courses
             label: Cours
             label_singular: cours
             widget: list
             required: false
+            hint: Les cours s'affichent en cartes sous l'introduction.
             summary: "{{title_fr}}"
             fields:
               - name: title_fr
@@ -866,7 +1033,12 @@ collections:
                 label: Niveau
                 widget: string
                 required: false
-                hint: "Ex. : 4e année génie électrique"
+                hint: "Ex. : 4e année génie électrique, Master 2"
+              - name: institution
+                label: Établissement
+                widget: string
+                required: false
+                hint: "Ex. : INSA Strasbourg"
               - name: description_fr
                 label: Description (français)
                 widget: text
@@ -1027,6 +1199,8 @@ collections:
                     value: news
                   - label: Recherche & projets
                     value: research
+                  - label: Collaborations industrielles
+                    value: industry
                   - label: Publications
                     value: publications
                   - label: Équipe et thèses
