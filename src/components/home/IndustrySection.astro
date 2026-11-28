@@ -1,7 +1,8 @@
 ---
 import Section from '../Section.astro';
 import Icon from '../Icon.astro';
-import { t, pick, type Lang } from '../../lib/i18n';
+import PartnerBand from '../PartnerBand.astro';
+import { t, pick, withBase, type Lang } from '../../lib/i18n';
 import { getIndustry, getSite } from '../../lib/content';
 
 interface Props { lang: Lang; title: string; alt?: boolean }
@@ -12,6 +13,12 @@ const site = getSite();
 const partners: any[] = (industry.partners || []).filter((p: any) => p && p.name && !p.hidden);
 const formats: any[] = (industry.formats || []).filter((f: any) => f && pick(f, 'title', lang));
 const contact = pick(industry, 'contact', lang);
+const band = industry.band || {};
+const bandItems = [
+  ...partners.filter((p) => p.in_band !== false),
+  ...(Array.isArray(band.extra) ? band.extra : []).filter((x: any) => x && x.name && !x.hidden),
+].map((p) => ({ name: String(p.name), logo: p.logo || '', link: p.link || '' }));
+const showBand = band.enabled !== false && bandItems.length >= 2;
 const host = (url: string) => {
   try {
     return new URL(url).hostname.replace(/^www\./, '');
@@ -25,24 +32,50 @@ const host = (url: string) => {
     <>
       <h3 class="subsection__title">{s.industry_partners}</h3>
       <ul class="partners">
-        {partners.map((p) => (
-          <li class="partner">
-            <div class="partner__head">
-              <h4 class="partner__name">{p.name}</h4>
-              {p.period && <span class="partner__period num">{p.period}</span>}
-            </div>
-            {p.full_name && <p class="partner__full">{p.full_name}</p>}
-            {pick(p, 'sector', lang) && <p class="partner__sector"><span class="tag">{pick(p, 'sector', lang)}</span></p>}
-            {pick(p, 'context', lang) && <p class="partner__context">{pick(p, 'context', lang)}</p>}
-            {p.link && host(p.link) && (
-              <a class="partner__link" href={p.link} rel="noopener">
-                {host(p.link)}<Icon name="external" />
-              </a>
-            )}
-          </li>
-        ))}
+        {partners.map((p) => {
+          const caption = pick(p, 'photo_caption', lang);
+          return (
+            <li class="partner">
+              <div class:list={['partner__media', p.photo ? 'partner__media--photo' : 'partner__media--plan']}>
+                {p.photo && (
+                  <img class="partner__photo" src={withBase(p.photo)} alt={caption || p.name} loading="lazy" decoding="async" />
+                )}
+                <span class:list={['partner__logo', !p.logo && 'partner__logo--word']}>
+                  {p.logo ? <img src={withBase(p.logo)} alt={`${p.name} logo`} loading="lazy" decoding="async" /> : p.name}
+                </span>
+                {p.photo && (caption || p.photo_credit) && (
+                  <span class="partner__caption">{caption}{caption && p.photo_credit ? ' · ' : ''}{p.photo_credit && `© ${p.photo_credit}`}</span>
+                )}
+              </div>
+              <div class="partner__body">
+                <div class="partner__head">
+                  <h4 class="partner__name">{p.name}</h4>
+                  {p.period && <span class="partner__period num">{p.period}</span>}
+                </div>
+                {p.full_name && <p class="partner__full">{p.full_name}</p>}
+                {pick(p, 'sector', lang) && <p class="partner__sector"><span class="tag">{pick(p, 'sector', lang)}</span></p>}
+                {pick(p, 'context', lang) && <p class="partner__context">{pick(p, 'context', lang)}</p>}
+                {p.link && host(p.link) && (
+                  <a class="partner__link" href={p.link} rel="noopener">
+                    {host(p.link)}<Icon name="external" />
+                  </a>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ul>
     </>
+  )}
+
+  {showBand && (
+    <PartnerBand
+      lang={lang}
+      items={bandItems}
+      label={pick(band, 'label', lang) || s.band_label}
+      speed={band.speed}
+      monochrome={band.monochrome !== false}
+    />
   )}
 
   {formats.length > 0 && (

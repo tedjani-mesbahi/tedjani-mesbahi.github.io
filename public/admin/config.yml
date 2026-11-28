@@ -859,6 +859,28 @@ collections:
               - name: name
                 label: Nom de l'entreprise
                 widget: string
+              - name: logo
+                label: Logo
+                widget: image
+                required: false
+                hint: SVG ou PNG à fond transparent, de préférence sur fond clair. Il s'affiche sur un cartouche blanc, dans la carte et dans le bandeau défilant.
+              - name: photo
+                label: Photo (facultatif)
+                widget: image
+                required: false
+                hint: Photo de la collaboration (visite, réunion, démonstrateur), format paysage. Sans photo, la carte affiche le logo sur fond quadrillé.
+              - name: photo_caption_fr
+                label: Légende de la photo (français)
+                widget: string
+                required: false
+              - name: photo_caption_en
+                label: Légende de la photo (anglais)
+                widget: string
+                required: false
+              - name: photo_credit
+                label: Crédit photo
+                widget: string
+                required: false
               - name: full_name
                 label: Nom complet ou entité
                 widget: string
@@ -890,11 +912,76 @@ collections:
                 label: Site web
                 widget: string
                 required: false
+              - name: in_band
+                label: Afficher dans le bandeau défilant
+                widget: boolean
+                default: true
+                required: false
               - name: hidden
                 label: Masquer du site
                 widget: boolean
                 default: false
                 required: false
+          - name: band
+            label: Bandeau défilant des logos
+            widget: object
+            required: false
+            collapsed: true
+            hint: Bandeau animé sous les cartes des partenaires. Il se met en pause au survol et reste immobile pour les visiteurs qui ont réduit les animations.
+            fields:
+              - name: enabled
+                label: Afficher le bandeau
+                widget: boolean
+                default: true
+              - name: label_fr
+                label: Titre (français)
+                widget: string
+                required: false
+                hint: "Ex. : En partenariat avec"
+              - name: label_en
+                label: Titre (anglais)
+                widget: string
+                required: false
+              - name: speed
+                label: Vitesse
+                widget: select
+                default: normal
+                options:
+                  - label: Lente
+                    value: slow
+                  - label: Normale
+                    value: normal
+                  - label: Rapide
+                    value: fast
+              - name: monochrome
+                label: Logos en gris, couleur au centre et au survol
+                widget: boolean
+                default: true
+              - name: extra
+                label: Autres logos du bandeau
+                label_singular: logo
+                widget: list
+                required: false
+                hint: Logos sans carte (financeurs, partenaires académiques…). Les partenaires ci-dessus y figurent déjà.
+                summary: "{{name}}"
+                fields:
+                  - name: name
+                    label: Nom
+                    widget: string
+                  - name: logo
+                    label: Logo
+                    widget: image
+                    required: false
+                    hint: Sans logo, le nom s'affiche en toutes lettres.
+                  - name: link
+                    label: Site web
+                    widget: string
+                    required: false
+                  - name: hidden
+                    label: Masquer
+                    widget: boolean
+                    default: false
+                    required: false
           - name: formats
             label: Formats de collaboration (« Travailler ensemble »)
             label_singular: format

@@ -2730,11 +2730,135 @@ a:hover {
 .partner {
   display: flex;
   flex-direction: column;
-  padding: 1.25rem 1.35rem 1.15rem;
+  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--bg);
   transition: box-shadow 0.25s var(--ease), border-color 0.25s;
+}
+
+.partner__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.1rem 1.35rem 1.15rem;
+}
+
+/* Card media: the partner's photo, or its logo drawn as a component on engineering paper. */
+.partner__media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.partner__media--plan {
+  background:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 20%, transparent) 1px, transparent 1.6px) 0 0 / 18px 18px,
+    var(--surface);
+}
+
+.partner__media--plan::before {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 1.5px;
+  transform: translateY(-50%);
+  background: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.partner__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.partner:hover .partner__photo {
+  transform: scale(1.04);
+}
+
+.partner__logo {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  height: 3.9rem;
+  min-width: 6.5rem;
+  max-width: 72%;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 20px -14px rgba(16, 38, 74, 0.45);
+  transition: transform 0.35s var(--ease);
+}
+
+.partner:hover .partner__media--plan .partner__logo {
+  transform: translateY(-2px);
+}
+
+.partner__logo img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.partner__logo--word {
+  color: #1f2328;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Solder terminals on both sides of the logo, on the wire. */
+.partner__media--plan .partner__logo::before,
+.partner__media--plan .partner__logo::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+  transform: translate(-50%, -50%);
+}
+
+.partner__media--plan .partner__logo::before {
+  left: 0;
+}
+
+.partner__media--plan .partner__logo::after {
+  left: 100%;
+}
+
+.partner__media--photo .partner__logo {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  height: 2.8rem;
+  min-width: 0;
+  max-width: 55%;
+  padding: 0.45rem 0.75rem;
+}
+
+.partner__caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1.6rem 0.9rem 0.6rem;
+  background: linear-gradient(to top, rgba(10, 14, 20, 0.78), rgba(10, 14, 20, 0));
+  color: #fff;
+  font-size: 0.8rem;
+  line-height: 1.35;
 }
 
 .partner:hover {
@@ -3020,5 +3144,260 @@ a:hover {
   .teach-intro {
     font-size: 1.06rem;
     line-height: 1.65;
+  }
+}
+
+/* ==========================================================================
+   Partner logo band: logos travel along a bus bar, current runs on the wire
+   ========================================================================== */
+
+.pband {
+  margin-top: clamp(2.25rem, 4vw, 3rem);
+}
+
+.pband__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.pband__label {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pband__toggle {
+  display: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-left: auto;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.pband__toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.pband__toggle svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pband__icon-play,
+.pband[data-paused] .pband__icon-pause {
+  display: none;
+}
+
+.pband[data-paused] .pband__icon-play {
+  display: block;
+}
+
+.pband__viewport {
+  position: relative;
+  overflow-x: auto;
+  padding-block: 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background:
+    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 18%, transparent) 1px, transparent 1.6px) 0 0 / 22px 22px,
+    var(--bg);
+  scrollbar-width: thin;
+}
+
+/* The bus bar. */
+.pband__viewport::before,
+.pband__viewport::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.pband__viewport::before {
+  height: 2px;
+  background: color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+
+.pband__track {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: max-content;
+  padding-left: clamp(1.25rem, 3vw, 2.5rem);
+  list-style: none;
+}
+
+.pband__item {
+  flex: none;
+  margin-right: clamp(2rem, 4.5vw, 3.75rem);
+}
+
+.pband__item[aria-hidden='true'] {
+  display: none;
+}
+
+.pband__chip {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 4.4rem;
+  min-width: 7rem;
+  padding: 0.75rem 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: #1f2328;
+  box-shadow: 0 8px 20px -14px rgba(16, 38, 74, 0.45);
+  transition: transform 0.3s var(--ease), border-color 0.3s, box-shadow 0.3s;
+}
+
+a.pband__chip:hover,
+a.pband__chip:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+}
+
+.pband__chip::before,
+.pband__chip::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--accent);
+  border-radius: 50%;
+  background: var(--bg);
+  transform: translate(-50%, -50%);
+}
+
+.pband__chip::before {
+  left: 0;
+}
+
+.pband__chip::after {
+  left: 100%;
+}
+
+.pband__chip img {
+  display: block;
+  width: auto;
+  height: 2.5rem;
+  max-width: 10.5rem;
+  object-fit: contain;
+}
+
+.pband__word {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* --lit (0 to 1) is set by the band script as a logo passes the middle. */
+.pband__chip {
+  scale: calc(1 + 0.08 * var(--lit, 0));
+  border-color: color-mix(in srgb, var(--accent) calc(var(--lit, 0) * 70%), var(--border));
+}
+
+.pband__chip::before,
+.pband__chip::after {
+  background: color-mix(in srgb, var(--accent) calc(var(--lit, 0) * 100%), var(--bg));
+  box-shadow: 0 0 0 calc(var(--lit, 0) * 4px) color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.pband--mono .pband__chip img {
+  filter: grayscale(calc(1 - var(--lit, 0)));
+  opacity: calc(0.62 + 0.38 * var(--lit, 0));
+}
+
+.pband--mono .pband__chip:hover img,
+.pband--mono .pband__chip:focus-visible img {
+  filter: none;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pband__toggle {
+    display: grid;
+  }
+
+  .pband__viewport {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  }
+
+  /* Current pulses running along the bus bar. */
+  .pband__viewport::after {
+    height: 4px;
+    background: repeating-linear-gradient(90deg, var(--accent) 0 5px, transparent 5px 36px);
+    border-radius: 2px;
+    opacity: 0.85;
+    animation: pband-current 1.1s linear infinite;
+  }
+
+  .pband__item[aria-hidden='true'] {
+    display: block;
+  }
+
+  .pband__track {
+    padding-left: 0;
+    animation: pband-roll var(--pband-duration, 50s) linear infinite;
+  }
+
+  .pband__viewport:hover .pband__track,
+  .pband__viewport:focus-within .pband__track,
+  .pband[data-paused] .pband__track,
+  .pband[data-paused] .pband__viewport::after {
+    animation-play-state: paused;
+  }
+
+  @keyframes pband-roll {
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  @keyframes pband-current {
+    to {
+      background-position-x: 36px;
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .pband__chip {
+    height: 3.7rem;
+    min-width: 5.5rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .pband__chip img {
+    height: 2rem;
+    max-width: 8rem;
+  }
+
+  .partner__logo {
+    height: 3.6rem;
   }
 }

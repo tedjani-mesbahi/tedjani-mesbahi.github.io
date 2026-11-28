@@ -107,6 +107,7 @@ All 26 items are in `src/content/news/` with sources.
 - EDF R&D CIFRE thesis on battery ageing modelling with AI (EDF R&D × ICube): https://seeds.cnrs.fr/wp-content/uploads/2024/07/Offre_These_EDF_INSA_Modelisation_Vieillissement_Batteries_IA.pdf
 - EDF co-authors (Emeric Brun, Isabelle Renault) and Assystem co-author (Redha Sadoun, 2017–2018): OpenAlex A5090221692
 - SATT Conectus, Eiffage industrial chair, OptHySource: the professor's own biography (about.yml), SBOVA teaser linked from team.yml
+- Logos in public/uploads/partners/: EDF from Wikimedia Commons ("Électricité de France logo.svg", public domain); Eiffage, Capgemini Engineering, Typhoon HIL, Assystem from each company's website header (SVG, checked: no scripts); SATT Conectus and Forsee Power from their websites (white PNG versions, white parts recoloured to dark ink so they read on a white cartouche).
 
 ## Sources
 

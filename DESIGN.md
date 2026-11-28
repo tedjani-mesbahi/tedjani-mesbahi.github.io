@@ -44,7 +44,7 @@ Restrained: neutrals plus one blue accent. Light theme by default (readers at de
 - **Project card**: 1 px border, 12 px radius, acronym in serif accent color, programme/role/period tags, summary, link; hover raises a soft offset shadow.
 - **Timeline**: vertical 2 px line with accent dots, period in tabular figures.
 - **Icon links**: monochrome inline SVG glyphs (email, Google Scholar, ORCID, LinkedIn, ResearchGate, HAL), 40 px hit area.
-- **Partner card** (industry section): company name in serif, period in tabular figures on the right, entity line muted, sector tag, one-sentence collaboration, domain link with an external-link glyph. Typographic only: no company logos.
+- **Partner card** (industry section): media strip on top (16:7). With a photo: the photo, logo cartouche top-left, caption and credit on a dark gradient. Without: the logo on a white cartouche sitting on a wire across engineering-paper dots, with solder terminals on both sides. Below: company name in serif, period in tabular figures, entity line, sector tag, one-sentence collaboration, domain link. Logos are the partners' official files (added on request), always on a white cartouche so they read in both themes.
 - **Collaboration formats**: icon tile + title + one line, four columns on wide screens; a bordered contact strip with one primary button closes the section.
 - **Teaching**: the professor's intro (serif, ~66ch) beside a bordered "Programmes and roles" panel; topic chips under the intro; courses as bordered cards (level and school tags); student projects in the facility-style callout.
 - Buttons and inputs: 8 px radius, 1 px border, accent fill for primary.
@@ -54,9 +54,13 @@ Restrained: neutrals plus one blue accent. Light theme by default (readers at de
 - **News slider ("À la une")**: bordered card at the top of News; photo left, headline panel right (stacked on mobile); arrows, dots, pause button, swipe, keyboard; auto-advance 7 s, off with reduced motion. News without a photo get a typographic poster (outlet name on the circuit grid).
 - **Gallery filmstrip**: dark film band (#15181d) with perforation rows, 4:3 frames with captions, snap scrolling, drag, arrows; click opens a native `<dialog>` lightbox.
 
+## Partner logo band (added on request)
+
+Under the partner cards: logos on white cartouches travel slowly to the left along a bus bar drawn across a dotted panel; current pulses run the other way on the wire. A logo passing the middle "switches on": full colour (otherwise greyscale), 8 % larger, accent border, terminals filled and haloed. Pauses on hover, keyboard focus and with its pause button; with reduced motion it is a static, scrollable row with the colour shown on hover. The editor can switch it off, change the speed, keep logos in colour, and add extra logos without a card.
+
 ## Motion
 
-One authored moment: current flowing through the circuit drawing (dash offset along the wires, slow, infinite but subtle). Everything else is short color and shadow transitions. `prefers-reduced-motion` stops the flow.
+Two authored moments, both electrical: current flowing through the circuit drawing, and the partner logo band (see above). The circuit flow is a dash offset along the wires, slow, infinite but subtle. Everything else is short color and shadow transitions. `prefers-reduced-motion` stops both.
 
 ## Don'ts
 

@@ -110,11 +110,22 @@ Menu **Réglages** → **Profil et coordonnées** :
 
 Menu **Pages** → **Collaborations industrielles** :
 
-- **Partenaires industriels** : une carte par entreprise (nom, secteur, nature de la collaboration en une ou deux phrases, période, site web). Faites glisser pour changer l'ordre ; cochez **Masquer du site** pour retirer un partenaire sans le supprimer. Pour une collaboration en cours, écrivez la période ainsi : « 2023 – ».
+- **Partenaires industriels** : une carte par entreprise. Pour chacune :
+  - **Logo** : SVG ou PNG à fond transparent (le logo s'affiche sur un cartouche blanc) ;
+  - **Photo** (facultatif) : une photo de la collaboration (visite, réunion, démonstrateur), format paysage, avec sa **légende** et son **crédit**. Sans photo, la carte montre le logo posé sur un fond quadrillé, comme un composant sur un schéma ;
+  - nom, secteur, nature de la collaboration (une ou deux phrases), période (« 2023 – » pour une collaboration en cours), site web ;
+  - **Afficher dans le bandeau défilant** et **Masquer du site**.
+  Faites glisser les cartes pour changer l'ordre.
+- **Bandeau défilant des logos** (sous les cartes) :
+  - **Afficher le bandeau** : décochez pour le retirer du site ;
+  - titre, **vitesse** (lente, normale, rapide) ;
+  - **Logos en gris** : les logos passent en couleur au centre du bandeau et au survol ; décochez pour les garder toujours en couleur ;
+  - **Autres logos du bandeau** : financeurs ou partenaires académiques qui n'ont pas de carte.
+  Le bandeau s'arrête au survol et avec son bouton pause ; il reste immobile pour les visiteurs qui ont désactivé les animations.
 - **Formats de collaboration** : les blocs « Travailler ensemble » (icône, titre, une phrase).
 - **Phrase d'appel au contact** : affichée avec un bouton « Prendre contact » qui ouvre un e-mail vers votre adresse.
 
-Pas de logos d'entreprises : les noms suffisent et évitent les questions de droits.
+Utilisez les logos officiels des partenaires (site de l'entreprise, kit presse) et seulement pour des collaborations réelles.
 
 ---
 

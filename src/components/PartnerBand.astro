@@ -1,0 +1,85 @@
+---
+// Rolling band of partner logos. Logos travel along a "bus bar" like components in series,
+// while current pulses run along the wire. Pauses on hover, on focus and with the button;
+// static and scrollable when the visitor prefers reduced motion.
+import { t, withBase, type Lang } from '../lib/i18n';
+
+interface Item { name: string; logo?: string; link?: string }
+interface Props { lang: Lang; items: Item[]; label?: string; speed?: string; monochrome?: boolean }
+const { lang, items, label, speed = 'normal', monochrome = true } = Astro.props;
+const s = t(lang);
+
+// Repeat the set until one half of the track is comfortably wider than a large screen,
+// then render that half twice so the loop is seamless.
+const half: Item[] = [];
+while (items.length && half.length < Math.max(10, items.length)) half.push(...items);
+const perItem = ({ slow: 7, normal: 5, fast: 3.4 } as Record<string, number>)[speed] ?? 5;
+const duration = `${Math.round(half.length * perItem)}s`;
+---
+{items.length > 0 && (
+  <div class:list={['pband', monochrome && 'pband--mono']} data-pband style={`--pband-duration:${duration}`}>
+    <div class="pband__head">
+      {label && <p class="pband__label">{label}</p>}
+      <button class="pband__toggle" type="button" data-pband-toggle aria-pressed="false" data-label-pause={s.band_pause} data-label-play={s.band_play} aria-label={s.band_pause} title={s.band_pause}>
+        <svg class="pband__icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" /></svg>
+        <svg class="pband__icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5l12 7-12 7z" /></svg>
+      </button>
+    </div>
+    <div class="pband__viewport">
+      <ul class="pband__track" aria-label={label || s.industry_partners}>
+        {[0, 1].map((copy) =>
+          half.map((item, i) => {
+            const hidden = copy === 1 || i >= items.length;
+            const inner = item.logo
+              ? <img src={withBase(item.logo)} alt={item.name} loading="lazy" decoding="async" />
+              : <span class="pband__word">{item.name}</span>;
+            return (
+              <li class="pband__item" aria-hidden={hidden ? 'true' : undefined}>
+                {item.link
+                  ? <a class="pband__chip" href={item.link} rel="noopener" tabindex={hidden ? -1 : undefined} title={item.name}>{inner}</a>
+                  : <span class="pband__chip" title={item.name}>{inner}</span>}
+              </li>
+            );
+          })
+        )}
+      </ul>
+    </div>
+  </div>
+)}
+
+<script>
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLElement>('[data-pband]').forEach((band) => {
+    const button = band.querySelector<HTMLButtonElement>('[data-pband-toggle]');
+    button?.addEventListener('click', () => {
+      const paused = band.toggleAttribute('data-paused');
+      button.setAttribute('aria-pressed', String(paused));
+      const text = (paused ? button.dataset.labelPlay : button.dataset.labelPause) || '';
+      button.setAttribute('aria-label', text);
+      button.title = text;
+    });
+
+    // Spotlight: logos light up as they pass the middle of the band.
+    const viewport = band.querySelector<HTMLElement>('.pband__viewport');
+    const chips = [...band.querySelectorAll<HTMLElement>('.pband__chip')];
+    if (!viewport || !chips.length) return;
+    let frame = 0;
+    let visible = false;
+    const tick = () => {
+      const box = viewport.getBoundingClientRect();
+      const center = box.left + box.width / 2;
+      const reach = Math.max(box.width * 0.3, 160);
+      for (const chip of chips) {
+        const rect = chip.getBoundingClientRect();
+        if (rect.right < box.left - 50 || rect.left > box.right + 50) continue;
+        const lit = Math.max(0, 1 - Math.abs(rect.left + rect.width / 2 - center) / reach);
+        chip.style.setProperty('--lit', (lit * lit * (3 - 2 * lit)).toFixed(3));
+      }
+      frame = visible && !reduceMotion.matches ? requestAnimationFrame(tick) : 0;
+    };
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (visible && !frame && !reduceMotion.matches) frame = requestAnimationFrame(tick);
+    }).observe(viewport);
+  });
+</script>

@@ -3,6 +3,11 @@ intro_fr: 'Thèses CIFRE, chaire industrielle, projets européens et transfert d
 intro_en: 'Industrial PhDs, an industrial chair, European projects and technology transfer: my battery research is built with companies in energy, mobility and construction.'
 partners:
   - name: EDF R&D
+    logo: /uploads/partners/edf.svg
+    photo: /uploads/news/2026-01-29-energetic-assemblee-generale-edf-capgemini.jpg
+    photo_caption_fr: Assemblée générale ENERGETIC au laboratoire EDF des Renardières, janvier 2026
+    photo_caption_en: ENERGETIC general assembly at the EDF Les Renardières lab, January 2026
+    photo_credit: INSA Strasbourg
     full_name: Électricité de France
     sector_fr: Énergie
     sector_en: Energy
@@ -10,8 +15,14 @@ partners:
     context_en: Industrial (CIFRE) PhD co-supervised with ICube on AI-based battery ageing models; partner in the European ENERGETIC project.
     period: 2023 –
     link: https://www.edf.fr/
+    in_band: true
     hidden: false
   - name: Eiffage
+    logo: /uploads/partners/eiffage.svg
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: ''
     sector_fr: Construction et énergie
     sector_en: Construction and energy
@@ -19,8 +30,14 @@ partners:
     context_en: Industrial chair.
     period: ''
     link: https://www.eiffage.com/
+    in_band: true
     hidden: false
   - name: SATT Conectus
+    logo: /uploads/partners/satt-conectus.png
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: Société d’accélération du transfert de technologies, Alsace
     sector_fr: Transfert de technologie
     sector_en: Technology transfer
@@ -28,8 +45,14 @@ partners:
     context_en: Maturation programmes, including SBOVA, using AI to optimise electric-vehicle batteries.
     period: ''
     link: https://www.conectus.fr/
+    in_band: true
     hidden: false
   - name: Capgemini Engineering
+    logo: /uploads/partners/capgemini-engineering.svg
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: Altran Prototypes Automobiles
     sector_fr: Ingénierie et R&D
     sector_en: Engineering and R&D
@@ -37,8 +60,14 @@ partners:
     context_en: Industrial partner in ENERGETIC, on next-generation battery management systems built on a digital twin.
     period: 2023 – 2026
     link: https://www.capgemini.com/
+    in_band: true
     hidden: false
   - name: Forsee Power
+    logo: /uploads/partners/forsee-power.png
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: ''
     sector_fr: Systèmes de batteries pour la mobilité
     sector_en: Battery systems for mobility
@@ -46,8 +75,14 @@ partners:
     context_en: Industrial partner in ENERGETIC.
     period: 2023 – 2026
     link: https://www.forseepower.com/
+    in_band: true
     hidden: false
   - name: Typhoon HIL
+    logo: /uploads/partners/typhoon-hil.svg
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: ''
     sector_fr: Simulation temps réel, hardware-in-the-loop
     sector_en: Real-time simulation, hardware-in-the-loop
@@ -55,8 +90,14 @@ partners:
     context_en: Industrial partner in ENERGETIC.
     period: 2023 – 2026
     link: https://www.typhoon-hil.com/
+    in_band: true
     hidden: false
   - name: Assystem
+    logo: /uploads/partners/assystem.svg
+    photo: ''
+    photo_caption_fr: ''
+    photo_caption_en: ''
+    photo_credit: ''
     full_name: ''
     sector_fr: Ingénierie
     sector_en: Engineering
@@ -64,7 +105,15 @@ partners:
     context_en: Joint papers on battery / supercapacitor hybrid storage and cell ageing in electric vehicles.
     period: 2017 – 2018
     link: https://www.assystem.com/
+    in_band: true
     hidden: true
+band:
+  enabled: true
+  label_fr: En partenariat avec
+  label_en: Working with
+  speed: normal
+  monochrome: true
+  extra: []
 formats:
   - icon: users
     title_fr: Thèses CIFRE et co-encadrées
