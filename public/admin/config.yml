@@ -863,12 +863,12 @@ collections:
                 label: Logo
                 widget: image
                 required: false
-                hint: SVG ou PNG à fond transparent, de préférence sur fond clair. Il s'affiche sur un cartouche blanc, dans la carte et dans le bandeau défilant.
+                hint: PNG, JPG ou SVG, sur fond blanc ou transparent. Sans photo, le logo remplit le haut de la carte sur fond blanc ; avec une photo, il se place en petit dans le coin supérieur droit. Il apparaît aussi dans le bandeau défilant.
               - name: photo
                 label: Photo (facultatif)
                 widget: image
                 required: false
-                hint: Photo de la collaboration (visite, réunion, démonstrateur), format paysage. Sans photo, la carte affiche le logo sur fond quadrillé.
+                hint: Facultatif. Photo de la collaboration (visite, réunion, démonstrateur), format paysage. Elle remplace le grand logo en haut de la carte.
               - name: photo_caption_fr
                 label: Légende de la photo (français)
                 widget: string

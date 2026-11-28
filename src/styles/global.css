@@ -2744,7 +2744,7 @@ a:hover {
   padding: 1.1rem 1.35rem 1.15rem;
 }
 
-/* Card media: the partner's photo, or its logo drawn as a component on engineering paper. */
+/* Card media: either the partner's logo on a plain white panel, or a photo with the logo in the top-right corner. */
 .partner__media {
   position: relative;
   display: grid;
@@ -2752,22 +2752,7 @@ a:hover {
   aspect-ratio: 16 / 7;
   overflow: hidden;
   border-bottom: 1px solid var(--border);
-  background: var(--surface);
-}
-
-.partner__media--plan {
-  background:
-    radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 20%, transparent) 1px, transparent 1.6px) 0 0 / 18px 18px,
-    var(--surface);
-}
-
-.partner__media--plan::before {
-  content: '';
-  position: absolute;
-  inset: 50% 0 auto;
-  height: 1.5px;
-  transform: translateY(-50%);
-  background: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: #fff;
 }
 
 .partner__photo {
@@ -2788,19 +2773,6 @@ a:hover {
   z-index: 1;
   display: grid;
   place-items: center;
-  height: 3.9rem;
-  min-width: 6.5rem;
-  max-width: 72%;
-  padding: 0.75rem 1.25rem;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: #fff;
-  box-shadow: 0 8px 20px -14px rgba(16, 38, 74, 0.45);
-  transition: transform 0.35s var(--ease);
-}
-
-.partner:hover .partner__media--plan .partner__logo {
-  transform: translateY(-2px);
 }
 
 .partner__logo img {
@@ -2811,44 +2783,50 @@ a:hover {
   object-fit: contain;
 }
 
+/* Logo only: large and centred on white, so PNG logos with a white background blend in. */
+.partner__media--plan .partner__logo {
+  position: absolute;
+  inset: 22% 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.35s var(--ease);
+}
+
+.partner__media--plan .partner__logo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.partner:hover .partner__media--plan .partner__logo {
+  transform: scale(1.04);
+}
+
 .partner__logo--word {
   color: #1f2328;
   font-family: var(--serif);
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 600;
   white-space: nowrap;
 }
 
-/* Solder terminals on both sides of the logo, on the wire. */
-.partner__media--plan .partner__logo::before,
-.partner__media--plan .partner__logo::after {
-  content: '';
-  position: absolute;
-  top: 50%;
-  width: 9px;
-  height: 9px;
-  border: 1.5px solid var(--accent);
-  border-radius: 50%;
-  background: var(--bg);
-  transform: translate(-50%, -50%);
-}
-
-.partner__media--plan .partner__logo::before {
-  left: 0;
-}
-
-.partner__media--plan .partner__logo::after {
-  left: 100%;
-}
-
+/* Photo: the logo sits on a small white plate in the top-right corner. */
 .partner__media--photo .partner__logo {
   position: absolute;
   top: 0.75rem;
-  left: 0.75rem;
+  right: 0.75rem;
   height: 2.8rem;
-  min-width: 0;
-  max-width: 55%;
+  max-width: 50%;
   padding: 0.45rem 0.75rem;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 18px -8px rgba(10, 14, 20, 0.45);
+}
+
+.partner__media--photo .partner__logo--word {
+  font-size: 1rem;
 }
 
 .partner__caption {
@@ -3397,7 +3375,4 @@ a.pband__chip:focus-visible {
     max-width: 8rem;
   }
 
-  .partner__logo {
-    height: 3.6rem;
-  }
 }

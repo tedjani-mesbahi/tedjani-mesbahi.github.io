@@ -111,8 +111,8 @@ Menu **Réglages** → **Profil et coordonnées** :
 Menu **Pages** → **Collaborations industrielles** :
 
 - **Partenaires industriels** : une carte par entreprise. Pour chacune :
-  - **Logo** : SVG ou PNG à fond transparent (le logo s'affiche sur un cartouche blanc) ;
-  - **Photo** (facultatif) : une photo de la collaboration (visite, réunion, démonstrateur), format paysage, avec sa **légende** et son **crédit**. Sans photo, la carte montre le logo posé sur un fond quadrillé, comme un composant sur un schéma ;
+  - **Logo** : PNG, JPG ou SVG, sur fond blanc ou transparent. Sans photo, il s'affiche en grand en haut de la carte, sur fond blanc ;
+  - **Photo** (facultatif) : une photo de la collaboration (visite, réunion, démonstrateur), format paysage, avec sa **légende** et son **crédit**. Avec une photo, le logo passe en petit dans le coin supérieur droit ;
   - nom, secteur, nature de la collaboration (une ou deux phrases), période (« 2023 – » pour une collaboration en cours), site web ;
   - **Afficher dans le bandeau défilant** et **Masquer du site**.
   Faites glisser les cartes pour changer l'ordre.
