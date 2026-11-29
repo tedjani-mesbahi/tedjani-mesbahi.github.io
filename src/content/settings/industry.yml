@@ -1,4 +1,3 @@
-# Rubrique « Collaborations industrielles » de la page d'accueil (modifiable dans Pages → Collaborations industrielles).
 intro_fr: 'Thèses CIFRE, chaire industrielle, projets européens et transfert de technologie : mes travaux sur les batteries se construisent avec les acteurs de l’énergie, de la mobilité et de la construction.'
 intro_en: 'Industrial PhDs, an industrial chair, European projects and technology transfer: my battery research is built with companies in energy, mobility and construction.'
 partners:
@@ -18,7 +17,7 @@ partners:
     in_band: true
     hidden: false
   - name: Eiffage
-    logo: /uploads/partners/eiffage.svg
+    logo: /uploads/Rmt_2400_01_colour_RGB.png
     photo: ''
     photo_caption_fr: ''
     photo_caption_en: ''
@@ -33,7 +32,7 @@ partners:
     in_band: true
     hidden: false
   - name: SATT Conectus
-    logo: /uploads/partners/satt-conectus.png
+    logo: /uploads/logo-conectus-couleur.png
     photo: ''
     photo_caption_fr: ''
     photo_caption_en: ''
@@ -48,7 +47,7 @@ partners:
     in_band: true
     hidden: false
   - name: Capgemini Engineering
-    logo: /uploads/partners/capgemini-engineering.svg
+    logo: /uploads/Capgemini_Engineering.svg.webp
     photo: ''
     photo_caption_fr: ''
     photo_caption_en: ''
@@ -107,6 +106,21 @@ partners:
     link: https://www.assystem.com/
     in_band: true
     hidden: true
+  - name: Siemens
+    logo: /uploads/images.png
+    photo: ''
+    photo_caption_fr: Usine du futur
+    photo_caption_en: industry 4.0 in manufacturingUsin
+    photo_credit: ''
+    full_name: ''
+    sector_fr: ''
+    sector_en: ''
+    context_fr: ''
+    context_en: ''
+    period: ''
+    link: ''
+    in_band: true
+    hidden: false
 band:
   enabled: true
   label_fr: En partenariat avec
