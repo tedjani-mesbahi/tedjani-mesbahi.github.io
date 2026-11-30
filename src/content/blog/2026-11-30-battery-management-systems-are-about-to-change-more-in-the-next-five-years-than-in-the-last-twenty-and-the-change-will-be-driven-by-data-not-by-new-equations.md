@@ -11,7 +11,7 @@ draft: false
 
 For three years, the ENERGETIC project gave us a front-row seat to that shift. Coordinated by INSA Strasbourg and the ICube laboratory, this Horizon Europe research and innovation action ran from June 2023 to August 2026 and brought together 14 partners from 7 countries, from academic laboratories to industrial players such as EDF, Forsee Power, Capgemini Engineering and Typhoon HIL. Its question was simple to state and hard to answer: what would a battery management system (BMS) look like if it were built on a data-rich digital twin rather than on the simplified models that most systems still rely on today?
 
-This post opens a series in which I will share what we learned, one lesson at a time.
+This article opens a series in which I will share what we learned, one lesson at a time.
 
 ## Why today's BMS are reaching their limits
 
@@ -35,7 +35,7 @@ The guiding principle throughout was explainability. An estimate of state of hea
 
 One of the project's most tangible legacies is a battery ageing platform at INSA Strasbourg, inaugurated in June 2026. With three cyclers, a climatic chamber and a safety cabinet, it can test up to 28 cells in parallel on real driving profiles such as WLTP and Artemis. Testing on realistic profiles rather than on idealised laboratory cycles is precisely what allows models to be trusted in the field.
 
-[PHOTO : la plateforme de vieillissement, idéalement avec l'équipe]
+![](/uploads/news/2026-06-01-plateforme-vieillissement-batteries.jpg)
 
 The platform will outlive the project. It is now available for new research collaborations and for industrial partners who need to understand how their cells age under realistic conditions.
 
