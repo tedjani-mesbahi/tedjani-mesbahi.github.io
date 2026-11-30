@@ -92,18 +92,18 @@ partners:
     in_band: true
     hidden: false
   - name: Assystem
-    logo: /uploads/partners/assystem.svg
+    logo: ''
     photo: ''
     photo_caption_fr: ''
     photo_caption_en: ''
     photo_credit: ''
     full_name: ''
-    sector_fr: Ingénierie
-    sector_en: Engineering
-    context_fr: Publications communes sur le stockage hybride batterie / supercondensateur et le vieillissement des cellules en véhicule électrique.
-    context_en: Joint papers on battery / supercapacitor hybrid storage and cell ageing in electric vehicles.
-    period: 2017 – 2018
-    link: https://www.assystem.com/
+    sector_fr: ''
+    sector_en: ''
+    context_fr: ''
+    context_en: ''
+    period: ''
+    link: ''
     in_band: true
     hidden: true
   - name: Siemens
@@ -114,11 +114,11 @@ partners:
     photo_credit: ''
     full_name: ''
     sector_fr: ''
-    sector_en: ''
-    context_fr: ''
-    context_en: ''
+    sector_en: Energy
+    context_fr: Projet de recherche technologique PRT
+    context_en: Technological research project
     period: ''
-    link: ''
+    link: https://www.siemens.com/fr-fr/
     in_band: true
     hidden: false
 band:
