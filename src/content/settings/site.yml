@@ -1,4 +1,3 @@
-# Profil et réglages généraux — modifiable dans le CMS (Réglages > Profil)
 name: Tedjani Mesbahi
 short_name: T. Mesbahi
 title_fr: Professeur des universités en génie électrique
@@ -7,10 +6,10 @@ tagline_fr: Batteries lithium-ion, sécurité des batteries et intelligence arti
 tagline_en: Lithium-ion batteries, battery safety and explainable AI for battery management.
 affiliation_fr: INSA Strasbourg · Laboratoire ICube (CNRS UMR 7357), équipe EM3
 affiliation_en: INSA Strasbourg · ICube Laboratory (CNRS UMR 7357), EM3 team
-photo: /uploads/profile/tedjani-mesbahi.jpg
-cv: ''
+photo: /uploads/citations.jpg
 photo_alt_fr: Portrait de Tedjani Mesbahi
 photo_alt_en: Portrait of Tedjani Mesbahi
+cv: ''
 email: tedjani.mesbahi@insa-strasbourg.fr
 phone: ''
 address_fr: |-
@@ -21,12 +20,12 @@ address_en: |-
   INSA Strasbourg
   24 boulevard de la Victoire
   67084 Strasbourg Cedex, France
-office: 'INSA Strasbourg, bureau 106 L · ICube Illkirch, bureau 216 B'
+office: INSA Strasbourg, bureau 106 L · ICube Illkirch, bureau 216 B
 open_positions_fr: Candidatures spontanées bienvenues pour des thèses, post-doctorats et stages sur les batteries, leur gestion et leur sécurité. Envoyez un CV et une lettre courte par e-mail.
 open_positions_en: Unsolicited applications are welcome for PhD, postdoc and internship positions on batteries, battery management and safety. Send a CV and a short letter by email.
 metrics:
   source: Google Scholar
-  as_of: '2026-10'
+  as_of: 2026-10
   citations: 2045
   h_index: 24
   i10_index: 42
