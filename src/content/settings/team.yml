@@ -31,7 +31,7 @@ members:
     topic: Diagnostic explicable basé sur la connaissance pour les batteries lithium-ion
     topic_en: ''
     with: Ahmed Samet
-    years: ''
+    years: '2026'
     link: https://theses.fr/s369701
   - name: Slimane Arbaoui
     role: phd
@@ -39,7 +39,7 @@ members:
     topic: Fouille d'un ensemble condensé de motifs à partir de séries temporelles pour une prédiction explicable
     topic_en: ''
     with: Romuald Boné
-    years: ''
+    years: '2026'
     link: https://theses.fr/s370506
   - name: Cyrine Soufi
     role: phd
@@ -47,7 +47,7 @@ members:
     topic: Passeport numérique des batteries pour un coût total de possession maîtrisé et une empreinte carbone réduite, grâce à l'apprentissage automatique et à un BMS intelligent
     topic_en: ''
     with: Christophe Lallement
-    years: ''
+    years: '2026'
     link: https://theses.fr/s371924
   - name: Théo Heitzmann
     role: phd
