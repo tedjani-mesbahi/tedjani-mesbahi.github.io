@@ -27,7 +27,7 @@ members:
     link: https://theses.fr/s412252
   - name: Marwa Zitouni
     role: phd
-    status: current
+    status: alumni
     topic: Diagnostic explicable basé sur la connaissance pour les batteries lithium-ion
     topic_en: ''
     with: Ahmed Samet
@@ -35,7 +35,7 @@ members:
     link: https://theses.fr/s369701
   - name: Slimane Arbaoui
     role: phd
-    status: current
+    status: alumni
     topic: Fouille d'un ensemble condensé de motifs à partir de séries temporelles pour une prédiction explicable
     topic_en: ''
     with: Romuald Boné
@@ -43,7 +43,7 @@ members:
     link: https://theses.fr/s370506
   - name: Cyrine Soufi
     role: phd
-    status: current
+    status: alumni
     topic: Passeport numérique des batteries pour un coût total de possession maîtrisé et une empreinte carbone réduite, grâce à l'apprentissage automatique et à un BMS intelligent
     topic_en: ''
     with: Christophe Lallement
