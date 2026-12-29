@@ -1,0 +1,20 @@
+name: CPJ-ASSET
+order: 10
+status: ongoing
+programme: MESRE & Agence nationale de la recherche ANR
+programme_en: MESRE & Agence nationale de la recherche ANR
+role_fr: Coordinateur
+role_en: coordinator
+period: 2026-2031
+period_fr: En cours
+period_en: Ongoing
+budget: 650k€
+partners_fr: INSA Strasbourg & ICube
+partners_en: ''
+title_fr: Algorithmes avancés pour la Souveraineté Energétique
+title_en: Advanced Algorithms for Energy Sovereignty
+summary_fr: "Face à la dépendance aux BMS extra-européens, ASSET développe trois axes de recherche pour une gestion souveraine et optimisée du stockage : gestion intelligente temps réel (réseaux, mobilité, data centers) ; supervision de technologies émergentes souveraines (batteries sodium-ion) ; jumeaux numériques hybrides physique/IA pour l’estimation des indicateurs SoX (SoC, SoH, SoP, RUL) et le passeport numérique des batteries. Des passerelles vers les domaines de la motorisation et de la production d'énergie/chaleur seront réalisées. La stratégie de maturation, en lien avec la SATT Conectus, met l'accent sur le transfert vers des secteurs stratégiques nationaux (transport, énergie, défense)."
+summary_en: 'To address the reliance on non-European Battery Management Systems (BMS), ASSET is pursuing three research avenues aimed at sovereign and optimized storage management: real-time intelligent management (for power grids, mobility, and data centers); oversight of emerging, sovereign technologies (such as sodium-ion batteries); and the development of hybrid digital twins—combining physics-based models with AI—to estimate SoX indicators (SoC, SoH, SoP, RUL) and support digital battery passports. The project will also establish links to the fields of powertrain systems and energy/heat generation. Its maturation strategy, developed in collaboration with SATT Conectus, focuses on technology transfer to key national sectors, including transport, energy, and defense.'
+link: ''
+grant: ''
+hidden: false
