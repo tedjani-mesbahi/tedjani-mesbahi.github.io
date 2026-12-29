@@ -1,0 +1,20 @@
+name: SAFE-BATT
+order: 10
+status: ongoing
+programme: CNRS - Cellule Énergie
+programme_en: CNRS - Cellule Énergie
+role_fr: Co-Coordinateur
+role_en: Co-Coordinator
+period: '2026'
+period_fr: ''
+period_en: ''
+budget: 16k€
+partners_fr: INSA-ICube, Femto-st, UMLP & Université de Strasbourg
+partners_en: INSA Strasbourg, ICube, Femto-st, UMLP & Université de Strasbourg
+title_fr: Vers des solutions intelligentes et adaptatives de diagnostic et de pronostic pour la sécurité et la durée de vie des batteries dans le stockage d’énergie renouvelable à l’échelle du réseau IA générative et explicable pour la gestion des batteries et les centres de données durables
+title_en: Toward Smart, Adaptive Diagnostic & Prognostic Solutions for Battery Safety and Lifespan in Grid-Scale Renewable Energy Storage Generative & Explainable AI for Battery Management and Sustainable Data Centers
+summary_fr: SAFE-BATT  développe des solutions de diagnostic et de pronostic intelligentes et adaptatives pour renforcer la sécurité et la durée de vie des batteries dédiées au stockage d’énergie renouvelable à l’échelle du réseau et aux centres de données durables. Le projet mobilise l’IA générative et explicable (XAI) afin de pallier la rareté des données de défaillance, d’anticiper le vieillissement en conditions réelles et de fournir des décisions transparentes et fiables pour la gestion énergétique.
+summary_en: SAFE-BATT develops intelligent, adaptive diagnostic and prognostic solutions to enhance the safety and lifespan of batteries used for grid-scale renewable energy storage and in sustainable data centers. The project leverages generative and explainable AI (XAI) to address the scarcity of failure data, anticipate aging under real-world conditions, and provide transparent, reliable decision-making for energy management.
+link: ''
+grant: ''
+hidden: false
