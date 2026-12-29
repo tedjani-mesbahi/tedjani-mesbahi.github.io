@@ -1,0 +1,20 @@
+name: XAIBATMAN
+order: 10
+status: completed
+programme: SATT Conectus
+programme_en: SATT Conectus
+role_fr: Coordinateur
+role_en: Coordinator
+period: 2021-2022
+period_fr: ''
+period_en: ''
+budget: 245k€
+partners_fr: INSA Strasbourg, ICube, Mob-ion , SATT Conectus
+partners_en: INSA Strasbourg, ICube, Mob-ion , SATT Conectus
+title_fr: Système intelligent et explicable de gestion des batteries lithium-ion
+title_en: Explainable Smart Battery Management System for Li-ion batteries
+summary_fr: En collaboration avec Mob-ion, le projet XAIBATMAN développe un système intelligent et explicable de gestion des batteries lithium-ion (BMS) pour les scooters électriques. En combinant diagnostic prédictif et IA explicable (XAI), il permet d’optimiser la sécurité, d’anticiper le vieillissement en conditions réelles d’usage et de prolonger la durée de vie des batteries pour une mobilité légère plus durable.
+summary_en: In collaboration with Mob-ion, the XAIBATMAN project is developing an intelligent and explainable battery management system (BMS) for electric scooters. By combining predictive diagnostics with explainable AI (XAI), the system optimizes safety, anticipates battery aging under real-world usage conditions, and extends battery lifespan, contributing to more sustainable light mobility.
+link: ''
+grant: ''
+hidden: false
