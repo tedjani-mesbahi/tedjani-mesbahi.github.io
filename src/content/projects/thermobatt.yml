@@ -1,0 +1,20 @@
+name: THERMOBATT
+order: 10
+status: ongoing
+programme: ED-MSII  & ICube
+programme_en: ED-MSII & ICube
+role_fr: Coordinateur
+role_en: Coordinator
+period: 2025-2029
+period_fr: En cours
+period_en: Ongoing
+budget: 250K€
+partners_fr: INSA Strasbourg, UNISTRA, ICube, SIS67
+partners_en: INSA Strasbourg, UNISTRA, ICube, SIS67
+title_fr: 'Emballement thermique dans les batteries : modélisation et prévention'
+title_en: 'THERMal runaway in BATteries: modeling and prevention'
+summary_fr: THERMOBATT est un projet dédié à l’étude de l’emballement thermique dans les batteries. Il combine la modélisation multiphysique (électrochimique, thermique et mécanique) pour simuler le déclenchement et la propagation de ce phénomène, et le développement de stratégies de prévention (gestion thermique, barrières isolantes, détection précoce) afin de renforcer la sécurité et la fiabilité des systèmes de stockage d’énergie
+summary_en: THERMOBATT is a project dedicated to the study of thermal runaway in batteries. It combines multiphysics modeling (electrochemical, thermal, and mechanical) to simulate the initiation and propagation of this phenomenon, alongside the development of prevention strategies—such as thermal management, insulating barriers, and early detection—to enhance the safety and reliability of energy storage systems.
+link: ''
+grant: ''
+hidden: false
