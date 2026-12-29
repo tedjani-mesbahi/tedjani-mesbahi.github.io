@@ -1,0 +1,20 @@
+name: OptHySource
+order: 10
+status: completed
+programme: SATT Conectus & SNA
+programme_en: SATT Conectus  & SNA
+role_fr: Coordinateur
+role_en: Coordinator
+period: 2021-2026
+period_fr: ''
+period_en: ''
+budget: 387K€
+partners_fr: SATT Conectus, France Elévateur, Bpifrance, INSA Strasbourg, ICube
+partners_en: SATT Conectus, France Elévateur, Bpifrance, INSA Strasbourg, ICube
+title_fr: Optimisation de la conception et de la gestion énergétique d’un système hybride de stockage d’énergie (HESS) combinant batteries et supercondensateurs, pour des applications liées à la mobilité électrique et/ou à des usages stationnaires.
+title_en: Optimization of the design and the energy management of a Hybrid Energy Storage System (HESS) using batteries and supercapacitors for e-mobility and/or stationary use-cases
+summary_fr: La technologie OPTHYSOURCE permet de définir, pour une application donnée, quelle sera le meilleur rapport puissance/endurance en combinant au moins 2 sources d’énergie différentes pour répondre au mieux au cas d’usage et ainsi offrir les meilleures performances (pics de puissance, récupération d’énergie de freinage, gestion des sources, …) électriques à partir d’un pack hybride tout en préservant les équipements en limitant leur vieillissement. Le tout ayant pour but d’améliorer le TCO (=Total Cost of Ownership).
+summary_en: OPTHYSOURCE technology makes it possible to determine the optimal power-to-endurance ratio for a given application by combining at least two different energy sources. This approach is tailored to the specific use case, delivering superior electrical performance—such as handling power peaks, recovering energy during braking, and managing energy sources—via a hybrid pack, all while protecting the components and limiting their degradation. The ultimate goal is to improve the TCO (Total Cost of Ownership).
+link: https://cdn-assets.inwink.com/f6feaf40-0efc-4d04-9900-4dc12beca5e7/ac007565-dd40-4d38-8105-47424a418e05
+grant: ''
+hidden: false
